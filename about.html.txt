@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>درباره ما | فروشگاه مبلمان</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<section class="about">
+<h2 style="text-align:center;">درباره ما</h2>
+<p style="text-align:center; max-width:700px; margin:auto;">فروشگاه ما ارائه‌دهنده انواع مبلمان منزل، سرویس خواب و میز ناهارخوری با کیفیت بالا و قیمت مناسب است. هدف ما رضایت مشتری و ارسال سریع محصولات به سراسر کشور است.</p>
+</section>
+</body>
+</html>

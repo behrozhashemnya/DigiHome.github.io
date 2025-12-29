@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فروشگاه مبلمان منزل</title>
+<meta name="description" content="فروشگاه آنلاین مبلمان، سرویس خواب، میز ناهارخوری و جلو مبلی">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header>
+<h1>فروشگاه مبلمان منزل</h1>
+<nav>
+<a href="index.html">خانه</a>
+<a href="products.html">محصولات</a>
+<a href="about.html">درباره ما</a>
+<a href="contact.html">تماس با ما</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>خرید آنلاین انواع مبلمان و سرویس‌های خانگی</h2>
+<p>مبل راحتی، کلاسیک، مدرن، سرویس خواب، میز ناهارخوری و جلو مبلی</p>
+<a class="btn" href="products.html">مشاهده محصولات</a>
+</section>
+
+<section class="features">
+<div>✔️ کیفیت تضمینی</div>
+<div>✔️ قیمت مناسب</div>
+<div>✔️ ارسال به سراسر کشور</div>
+</section>
+
+<footer>
+<p>© 2025 فروشگاه مبلمان</p>
+</footer>
+</body>
+</html>

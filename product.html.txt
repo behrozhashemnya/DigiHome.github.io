@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محصولات | فروشگاه مبلمان</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<h2 style="text-align:center;">محصولات ما</h2>
+
+<div class="products">
+  <div class="product">
+    <img src="assets/images/sofa1.jpg" alt="مبل راحتی">
+    <h3>مبل راحتی 7 نفره</h3>
+    <p>پارچه قابل انتخاب | زمان تحویل: 10 روز</p>
+    <a class="btn" href="https://wa.me/989XXXXXXXXX?text=سلام،%20قیمت%20مبل%20راحتی%207%20نفره%20رو%20می‌خواستم">استعلام قیمت در واتساپ</a>
+  </div>
+  
+  <div class="product">
+    <img src="assets/images/classic_sofa.jpg" alt="مبل کلاسیک">
+    <h3>مبل کلاسیک 5 نفره</h3>
+    <p>پارچه و چوب طبیعی | زمان تحویل: 15 روز</p>
+    <a class="btn" href="https://wa.me/989XXXXXXXXX?text=سلام،%20قیمت%20مبل%20کلاسیک%205%20نفره%20رو%20می‌خواستم">استعلام قیمت در واتساپ</a>
+  </div>
+  
+  <div class="product">
+    <img src="assets/images/bedroom.jpg" alt="سرویس خواب">
+    <h3>سرویس خواب دو نفره</h3>
+    <p>کلاف چوبی | زمان تحویل: 20 روز</p>
+    <a class="btn" href="https://wa.me/989XXXXXXXXX?text=سلام،%20قیمت%20سرویس%20خواب%20دو%20نفره%20رو%20می‌خواستم">استعلام قیمت در واتساپ</a>
+  </div>
+  
+  <div class="product">
+    <img src="assets/images/dining_set.jpg" alt="میز ناهارخوری">
+    <h3>میز ناهارخوری 6 نفره</h3>
+    <p>چوب و صندلی هماهنگ | زمان تحویل: 12 روز</p>
+    <a class="btn" href="https://wa.me/989XXXXXXXXX?text=سلام،%20قیمت%20میز%20ناهارخوری%206%20نفره%20رو%20می‌خواستم">استعلام قیمت در واتساپ</a>
+  </div>
+  
+  <div class="product">
+    <img src="assets/images/coffee_table.jpg" alt="جلو مبلی">
+    <h3>جلو مبلی با میز عسلی</h3>
+    <p>ست کامل با مبل | زمان تحویل: 10 روز</p>
+    <a class="btn" href="https://wa.me/989XXXXXXXXX?text=سلام،%20قیمت%20جلو%20مبلی%20رو%20می‌خواستم">استعلام قیمت در واتساپ</a>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تماس با ما | فروشگاه مبلمان</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<section class="contact">
+<h2 style="text-align:center;">تماس با ما</h2>
+<p style="text-align:center;">شماره تماس: ۰۹۹XXXXXXXXX</p>
+<p style="text-align:center;">واتساپ: <a href="https://wa.me/989XXXXXXXXX">ارسال پیام</a></p>
+<p style="text-align:center;">برای ثبت سفارش فرم زیر را پر کنید:</p>
+<p style="text-align:center;"><a class="btn" href="https://forms.gle/XXXX">فرم ثبت سفارش</a></p>
+</section>
+</body>
+</html>
